@@ -1,0 +1,13 @@
+partition,group,y,n
+test,A,0,2870
+test,A,1,753
+test,B,0,1803
+test,B,1,575
+train_pool,A,0,8609
+train_pool,A,1,2257
+train_pool,B,0,5409
+train_pool,B,1,1723
+validation,A,0,2870
+validation,A,1,753
+validation,B,0,1803
+validation,B,1,575

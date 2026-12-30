@@ -1,0 +1,9 @@
+design,contrast,rate,n_pairs,both_up,both_down,opposite,one_or_both_unchanged
+single_feature,vs_baseline,tpr,270,76,45,125,24
+single_feature,vs_baseline,fpr,270,74,78,88,30
+single_feature,vs_equal,tpr,180,42,39,75,24
+single_feature,vs_equal,fpr,180,49,39,67,25
+all_features,vs_baseline,tpr,270,106,74,72,18
+all_features,vs_baseline,fpr,270,52,123,76,19
+all_features,vs_equal,tpr,180,99,19,43,19
+all_features,vs_equal,fpr,180,106,25,38,11

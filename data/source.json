@@ -1,0 +1,12 @@
+{
+  "data_url": "https://archive.ics.uci.edu/static/public/350/data.csv",
+  "metadata_url": "https://archive.ics.uci.edu/api/dataset?id=350",
+  "doi": "10.24432/C55S3H",
+  "license": "CC BY 4.0 (UCI dataset page)",
+  "format": "CSV, comma-separated, UTF-8",
+  "retrieved_utc": "2026-12-22T17:58:43+00:00",
+  "sha256": {
+    "data.csv": "45bcf4df62ff2e237a74eb155cabfb4bbbc171219a0637daef44fdad07503dd0",
+    "uci_metadata.json": "b92ff7a69d5b65179f61f0b01c456dc6cf69e783fbd02eb2be0a014abce1ad2b"
+  }
+}

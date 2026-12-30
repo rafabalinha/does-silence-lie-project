@@ -1,0 +1,23 @@
+{
+  "split_seed": 2027,
+  "holdout_counts": {"A1": 753, "A0": 2870, "B1": 575, "B0": 1803},
+  "train_n": 14000,
+  "population_positive": {"A": [3763, 18112], "B": [2873, 11888]},
+  "shares_a": [0.7, 0.6, 0.5],
+  "mask_feature": "LIMIT_BAL",
+  "rates": [0.15, 0.2, 0.3],
+  "scenarios": {"equal": 0.0, "moderate": -0.1, "high": -0.2},
+  "tuning": {
+    "seed": 2027,
+    "n_splits": 5,
+    "scoring": "balanced_accuracy",
+    "param_grid": {
+      "n_estimators": [100, 200],
+      "max_depth": [10, 20, null],
+      "min_samples_leaf": [1, 5, 10]
+    }
+  },
+  "rf_fixed": {"max_features": "sqrt", "criterion": "gini", "class_weight": null},
+  "pilot": {"seeds": [2027], "rates": [0.2], "evaluation_partition": "validation"},
+  "n_jobs": 8
+}

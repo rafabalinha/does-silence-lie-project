@@ -1,0 +1,9 @@
+design,contrast,gap,n_pairs,n_fell,worse_0,worse_1,worse_2
+single_feature,vs_baseline,abs_eod,270,115,39,56,20
+single_feature,vs_baseline,abs_fprd,270,129,59,54,16
+single_feature,vs_equal,abs_eod,180,86,27,41,18
+single_feature,vs_equal,abs_fprd,180,95,33,39,23
+all_features,vs_baseline,abs_eod,270,113,43,35,35
+all_features,vs_baseline,abs_fprd,270,152,84,45,23
+all_features,vs_equal,abs_eod,180,91,52,29,10
+all_features,vs_equal,abs_fprd,180,107,19,40,48
